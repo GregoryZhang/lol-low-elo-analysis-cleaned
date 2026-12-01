@@ -11,6 +11,7 @@ As I conducted this project last year before my master's at UChicago, there are 
 3. Manually selecting correlated variables to remove was a subjective decision I did, so the p-values are optimistic 
 4. Games aren't independent. My skill for each game is related to the previous games played, and matchmaking itself creates some streaks and dependence on games.
 5. Test size was not very large so my AUC is pretty uncertain as well. Need a lot more data upfront to ensure my test size is also large enough or utilize cross-validation.
+
 There are definitely more errors I made with this project as well! This list is not comprehensive. 
 
 To set up the environment, create and activate a virtual environment and install the requirements in the command prompt:
